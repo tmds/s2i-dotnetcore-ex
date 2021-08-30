@@ -1,0 +1,6 @@
+#!/bin/bash
+
+id -a
+
+# call base assemble script
+$STI_SCRIPTS_PATH/assemble
