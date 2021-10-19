@@ -1,0 +1,7 @@
+#!/bin/bash
+
+id
+whoami
+
+# call base run script
+$STI_SCRIPTS_PATH/assemble
