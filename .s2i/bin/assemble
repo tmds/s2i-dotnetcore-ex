@@ -1,0 +1,8 @@
+#!/bin/bash
+
+set -ex
+
+cat /sys/fs/cgroup/cpu,cpuacct/cpu.cfs_quota_us
+cat /sys/fs/cgroup/cpu,cpuacct/cpu.cfs_period_us
+
+exit 1
