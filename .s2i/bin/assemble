@@ -1,0 +1,9 @@
+#!/bin/bash
+
+set -ex
+
+mv /tmp/src/* ./
+
+dotnet run --project print_cgroup
+
+exit 1
