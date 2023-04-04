@@ -4,6 +4,8 @@ set -ex
 
 mv /tmp/src/* ./
 
+/usr/libexec/s2i/container-tool info
+
 dotnet run --project print_cgroup
 
 exit 1
