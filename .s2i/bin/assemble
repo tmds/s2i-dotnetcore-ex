@@ -6,6 +6,7 @@ mv /tmp/src/* ./
 
 /usr/libexec/s2i/container-tool info
 
+export DOTNET_PROCESSOR_COUNT=1
 dotnet run --project print_cgroup
 
 exit 1
